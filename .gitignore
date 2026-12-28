@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+*.log
+downloads/
+*.zip
+*.csv
+*.tsv
+*.sql.gz
+*.dump
+*.backup
+*.bak
+.DS_Store
+Thumbs.db
